@@ -1,6 +1,6 @@
 {
   "provider": "boat",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-07",
   "summary": "A flat hourly price per size, per second while the machine exists; the $20 plan is prepaid machine time.",
   "shapes": [
     {
@@ -46,14 +46,24 @@
       "credit": 20,
       "note": "Usage over the plan is drawn from a separate wallet.",
       "excludesShapes": [
+        "large",
         "xlarge"
       ]
     },
     {
       "name": "$100 plan",
       "fee": 100,
-      "credit": 100,
-      "note": "Needed for the xlarge size; usage over the plan is drawn from a separate wallet."
+      "credit": 105,
+      "note": "Needed for the large size; includes $105 of VM time (+5%). Usage over that is drawn from a separate wallet.",
+      "excludesShapes": [
+        "xlarge"
+      ]
+    },
+    {
+      "name": "$250 plan",
+      "fee": 250,
+      "credit": 268,
+      "note": "Needed for the xlarge size; includes $268 of VM time (+7.2%). Usage over that is drawn from a separate wallet."
     }
   ],
   "notes": [
@@ -61,7 +71,7 @@
     "Starts past the plan's included number cost $0.03 (to 1.5x), $0.05 (to 2x) and $0.07 (to 6x) from the wallet, and fail above 6x in an hour or a day (3x in a minute): on the $20 plan, start 1,201 in a day fails. Each start pays the highest of its minute, hour and day rate.",
     "No free tier; the 7-day trial needs a card.",
     "Boat says it does not bill egress.",
-    "The xlarge size needs the $100 plan or higher; the $20 plan cannot run it."
+    "The large size needs the $100 plan or higher; xlarge needs the $250 plan. Accounts from before December 2026 keep the sizes they already had. From $100 up, included VM time is more than the fee: +5% on $100 ($105), +7.2% on $250 ($268)."
   ],
   "sources": [
     {

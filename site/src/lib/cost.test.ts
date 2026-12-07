@@ -71,8 +71,8 @@ const task = (vcpu: number, ram: number, minutes: number) =>
   ({ vcpu, ram, disk: 10, mode: "tasks", tasks: 1, taskMinutes: minutes, machines: 1, hoursPerDay: 0, daysPerMonth: 30, keepDisk: false, busy: 0, awake: 1, model: "", messagesPerDay: 0, kTokens: 0 }) as const;
 
 test("plan gates, minimums and fixed shapes from the providers' own pages", () => {
-  // Boat's xlarge needs the $100 plan; InstaBox's 16/32 needs Builder.
-  assert.equal(price(card("boat"), task(16, 32, 60)).total, 100);
+  // Boat's xlarge needs the $250 plan; InstaBox's 16/32 needs Builder.
+  assert.equal(price(card("boat"), task(16, 32, 60)).total, 250);
   assert.equal(price(card("instabox"), task(16, 32, 60)).plan, "Builder");
   // DigitalOcean: a one-second run on the $1-an-hour 32/64 size is billed 60 seconds, more than the $0.01 floor.
   assert.ok(Math.abs(price(card("digitalocean"), task(32, 64, 1 / 60)).total - 1 / 60) < 1e-4);

@@ -1,6 +1,24 @@
 {
   "changes": [
     {
+      "date": "2026-12-07",
+      "title": "Boat moved xlarge to the $250 plan and added extra included time on paid plans",
+      "provider": "boat",
+      "what": "Hourly size rates are unchanged ($0.018 / $0.036 / $0.072 / $0.200). New accounts now need the $100 plan for large and the $250 plan for xlarge (xlarge was on $100). From $100 up, included VM time is more than the fee: $105 on $100 and $268 on $250. Saved snapshots start at $100. A/B/C still land on the $20 plan. The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://docs.boat.dev/pricing",
+          "quote": "`large` needs the $100 plan or higher. `xlarge` needs the $250 plan or higher.",
+          "confidence": "pricing-page"
+        },
+        {
+          "url": "https://docs.boat.dev/pricing",
+          "quote": "From the $100 plan up, you get more VM time than you pay: +5% on $100, up to +12.5% on $2000.",
+          "confidence": "pricing-page"
+        }
+      ]
+    },
+    {
       "date": "2026-11-26",
       "title": "Styne added: E2B-compatible microVMs from $0.016 an hour, with cloud browsers that stay logged in",
       "provider": "styne",
