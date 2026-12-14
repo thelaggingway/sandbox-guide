@@ -1,6 +1,6 @@
 {
   "provider": "styne",
-  "checkedOn": "2026-11-26",
+  "checkedOn": "2026-12-14",
   "summary": "A monthly plan with included VM hours, then a flat hourly price per size, billed per second while running; paused costs nothing.",
   "shapes": [
     {

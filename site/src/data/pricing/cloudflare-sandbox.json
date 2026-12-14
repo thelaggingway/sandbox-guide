@@ -1,6 +1,6 @@
 {
   "provider": "cloudflare-sandbox",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per 10 ms on the Workers Paid bill: CPU only while working, memory and disk for as long as the instance runs.",
   "cpu": {
     "rate": 0.072,

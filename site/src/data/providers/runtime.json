@@ -3,11 +3,11 @@
   "name": "Runtime",
   "url": "https://withruntime.com",
   "status": "researched",
-  "checkedOn": "2026-11-23",
+  "checkedOn": "2026-12-14",
   "oneLiner": "Firecracker microVMs billed on measured CPU, with the strongest secret handling in this set.",
   "whatItIs": [
     "Runtime Cloud is a hosted fleet of Firecracker microVMs that an agent, or the program driving it, creates, runs commands in, pauses, forks and deletes over an API.",
-    "It is sold as compute for AI-agent workloads rather than websites or long-lived servers. The commercial pitch is that CPU is billed on measured use with a very low idle floor, so a sandbox waiting on a language model costs almost nothing.",
+    "It is sold as compute for AI-agent workloads rather than websites or long-lived servers. The commercial pitch is that CPU is billed on measured use with a quarter-vCPU floor, so a sandbox waiting on a language model still pays a quarter of each vCPU plus memory.",
     "Twenty products sit behind one API, CLI, MCP server and SDK set: sandboxes, secrets, images, volumes, snapshots, previews, desktop, metrics, webhooks, OpenTelemetry, TCP ports, private networks and more."
   ],
   "whoFor": "Teams building agent products that execute model-written code, and teams migrating off a rival sandbox SDK: drop-in shims exist for E2B, Daytona, Vercel and Blaxel.",
@@ -15,8 +15,8 @@
   "sizes": "No fixed size menu: any vCPU / memory / disk combination inside the plan bounds. Pro allows 8 vCPU and 32 GiB; Growth 16 vCPU and 64 GiB; Scale 32 vCPU and 96 GiB. CPU is shared by default; reserved guarantees every vCPU at full price.",
   "billing": {
     "model": "A monthly plan whose fee comes back as usage: Pro $25 ($25 included), Growth $99 ($110 included), Scale $499 ($575 included). There is no free plan.",
-    "meter": "Per second: $0.03 per busy vCPU-hour measured, with a 100-millicore floor per sandbox, plus $0.008 per reserved GB-hour of memory. Running disk is $0.10 per decimal GB per 30-day month; paused storage is $0.18 per GB-month. Outbound traffic is $0.03 per GB with none free.",
-    "stopped": "A paused machine pays only for storage at the warm rate. Only delete ends the charge.",
+    "meter": "Per second: $0.03 per busy vCPU-hour measured, with a floor of a quarter of each vCPU while running, plus $0.008 per reserved GB-hour of memory. Disk is $0.15 per decimal GB per 30-day month while running and while paused. Outbound traffic is $0.04 per GB with none free.",
+    "stopped": "A paused machine pays only for storage, at the same $0.15 per GB-month as running disk. Only delete ends the charge.",
     "planFee": "Pro $25, Growth $99, Scale $499 a month. The fee returns as usage ($25, $110, $575). Yearly is 12 months for the price of 10.",
     "minimum": "No minimum billing period. Signing up takes no card; creating a machine asks for one and starts a 7-day Pro trial with $5 of usage."
   },
@@ -31,9 +31,9 @@
           "amount": "$5.33"
         },
         {
-          "label": "CPU at the 100-millicore floor",
-          "arithmetic": "0.1 \u00d7 166.67 h \u00d7 $0.03",
-          "amount": "$0.50"
+          "label": "CPU at the quarter-vCPU floor",
+          "arithmetic": "0.5 \u00d7 166.67 h \u00d7 $0.03",
+          "amount": "$2.50"
         },
         {
           "label": "CPU fully busy",
@@ -42,8 +42,8 @@
         },
         {
           "label": "Disk while running",
-          "arithmetic": "10.74 GB \u00d7 $0.10 \u00d7 166.67/720",
-          "amount": "$0.25"
+          "arithmetic": "10.74 GB \u00d7 $0.15 \u00d7 166.67/720",
+          "amount": "$0.37"
         },
         {
           "label": "Pro plan",
@@ -53,13 +53,13 @@
       ],
       "total": "$25.00",
       "notes": [
-        "Usage is about $6.08 to $15.58, under Pro's $25 included usage, so the month costs the $25 fee.",
+        "Usage is about $8.20 to $15.70, under Pro's $25 included usage, so the month costs the $25 fee.",
         "The range exists because per-task CPU use is not published; the floor sets the bill for a task that mostly waits.",
         "Growth at $99 would cost more for this workload."
       ]
     },
     "B": {
-      "headline": "$60.92 to $128.76 a month",
+      "headline": "$76.78 to $131.48 a month",
       "shape": "4 vCPU / 8 GiB / 50 GiB, 730 h, always on",
       "lines": [
         {
@@ -68,9 +68,9 @@
           "amount": "$46.72"
         },
         {
-          "label": "CPU at 10% busy",
-          "arithmetic": "0.4 \u00d7 730 \u00d7 $0.03",
-          "amount": "$8.76"
+          "label": "CPU at the quarter-vCPU floor",
+          "arithmetic": "1.0 \u00d7 730 \u00d7 $0.03",
+          "amount": "$21.90"
         },
         {
           "label": "CPU fully busy",
@@ -79,25 +79,25 @@
         },
         {
           "label": "Disk while running",
-          "arithmetic": "53.7 GB \u00d7 $0.10 \u00d7 730/720",
-          "amount": "$5.44"
+          "arithmetic": "53.69 GB \u00d7 $0.15 \u00d7 730/720",
+          "amount": "$8.16"
         },
         {
           "label": "Pro at 10% busy",
-          "arithmetic": "$60.92 usage, $25 included, so the bill is the usage",
-          "amount": "$60.92"
+          "arithmetic": "$76.78 usage, $25 included, so the bill is the usage",
+          "amount": "$76.78"
         },
         {
           "label": "Growth at full CPU",
-          "arithmetic": "$99 fee + ($139.76 \u2212 $110 included)",
-          "amount": "$128.76"
+          "arithmetic": "$99 fee + ($142.48 \u2212 $110 included)",
+          "amount": "$131.48"
         }
       ],
-      "total": "$60.92 to $128.76",
+      "total": "$76.78 to $131.48",
       "notes": [
         "Always-on needs `persistent: true` or `idlePauseSeconds: 0`; otherwise the box pauses after 5 idle minutes.",
         "Disk is an upper bound: only blocks the disk alone holds are billed, so a mostly empty disk costs less.",
-        "The low end is Pro. At full CPU, usage is $139.76, and Growth ($99 fee, $110 included) is cheaper than staying on Pro."
+        "The low end is Pro. At full CPU, usage is $142.48, and Growth ($99 fee, $110 included) is cheaper than staying on Pro."
       ]
     },
     "C": {
@@ -106,8 +106,8 @@
       "lines": [
         {
           "label": "Running, at the floor",
-          "arithmetic": "0.1 \u00d7 90 \u00d7 $0.03 + 4 \u00d7 90 \u00d7 $0.008",
-          "amount": "$3.15"
+          "arithmetic": "0.5 \u00d7 90 \u00d7 $0.03 + 4 \u00d7 90 \u00d7 $0.008",
+          "amount": "$4.23"
         },
         {
           "label": "Running, fully busy",
@@ -115,14 +115,14 @@
           "amount": "$8.28"
         },
         {
-          "label": "Running disk (standard)",
-          "arithmetic": "21.5 GB \u00d7 $0.10 \u00d7 90/720",
-          "amount": "$0.27"
+          "label": "Running disk",
+          "arithmetic": "21.47 GB \u00d7 $0.15 \u00d7 90/720",
+          "amount": "$0.40"
         },
         {
-          "label": "Paused disk (warm)",
-          "arithmetic": "21.5 GB \u00d7 $0.18 \u00d7 640/720",
-          "amount": "$3.44"
+          "label": "Paused disk",
+          "arithmetic": "21.47 GB \u00d7 $0.15 \u00d7 640/720",
+          "amount": "$2.86"
         },
         {
           "label": "Pro plan",
@@ -133,8 +133,8 @@
       "total": "$25.00",
       "notes": [
         "The calculator's month is 730 hours, so 640 hours are paused.",
-        "Usage is about $7.12 to $11.99, under Pro's $25 included usage.",
-        "Paused storage is billed at the warm rate ($0.18/GB-month), not the running standard rate."
+        "Usage is about $7.49 to $11.54, under Pro's $25 included usage.",
+        "Paused storage is billed at the same $0.15/GB-month as running disk."
       ]
     }
   },
@@ -198,7 +198,7 @@
         "value": "The certificates on its trust page belong to suppliers, including its Virginia data centre. No Runtime-owned SOC 2 is claimed.",
         "source": {
           "url": "https://withruntime.com/docs/trust",
-          "quote": "Sandboxes, their disks and memory — Data center, Virginia — SOC 1, SOC 2 and SOC 3 Type 2; ISO 27001",
+          "quote": "Sandboxes, their disks and memory \u2014 Data center, Virginia \u2014 SOC 1, SOC 2 and SOC 3 Type 2; ISO 27001",
           "confidence": "docs-confirmed"
         }
       }
@@ -206,7 +206,7 @@
   },
   "fits": {
     "well": [
-      "An agent that mostly waits: measured CPU with a 100-millicore floor makes an idle 2 vCPU / 4 GB hour about $0.04.",
+      "An agent that mostly waits: measured CPU with a quarter-vCPU floor makes an idle 2 vCPU / 4 GB hour about $0.047.",
       "A small team that needs SSO, SCIM, a 400-day audit log and per-key spend limits without an enterprise plan.",
       "Secrets that must not enter the machine, plus OIDC tokens for AWS or GCP."
     ],
@@ -322,7 +322,7 @@
     "OIDC workload identity that AWS and GCP can trust.",
     "Pause with memory, and snapshots that keep memory by default.",
     "Custom roles on Growth and above; SSO, SCIM and a year of audit log on Scale.",
-    "Billed on measured CPU, so a box waiting on a model costs the 100-millicore floor plus memory.",
+    "Billed on measured CPU, so a box waiting on a model costs a quarter of each vCPU plus memory.",
     "The Pro fee comes back as usage, and a 7-day trial includes $5."
   ],
   "sources": [

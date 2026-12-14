@@ -1,6 +1,6 @@
 {
   "provider": "morph",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Compute units per hour: the largest of vCPU, RAM ÷ 4 and disk ÷ 16, at $0.05 each.",
   "mcu": {
     "rate": 0.05,

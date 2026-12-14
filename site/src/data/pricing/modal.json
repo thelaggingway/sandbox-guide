@@ -1,6 +1,6 @@
 {
   "provider": "modal",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per second on the higher of requested and used CPU and memory, at 3× list for sandboxes; there is no stopped state.",
   "cpu": {
     "rate": 0.070956,

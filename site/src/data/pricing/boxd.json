@@ -1,6 +1,6 @@
 {
   "provider": "boxd",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per second on three meters: active vCPU while running, memory on what is actually resident, disk on bytes written in every state.",
   "cpu": {
     "rate": 0.047,
