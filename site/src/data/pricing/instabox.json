@@ -1,6 +1,6 @@
 {
   "provider": "instabox",
-  "checkedOn": "2026-11-23",
+  "checkedOn": "2026-12-14",
   "summary": "Per second on the size you asked for, out of a monthly plan that is also a credit; paid plans include a pool of disk, and only disk beyond it bills.",
   "cpu": {
     "rate": 0.004,

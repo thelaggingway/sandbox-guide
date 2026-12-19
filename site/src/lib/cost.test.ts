@@ -30,16 +30,17 @@ const handWorked: [string, "a" | "b" | "c", number][] = [
   // boxd bills active vCPU only (pricing page, 2026-11-12): 4 × 0.1 × $0.047 × 730 + 8 GiB × $0.014 × 730 + 50 × $0.000096 × 730.
   // A: 166.67 h × (2 × 0.5 × 0.047 + 4 × 0.014 + 10 × 0.000096); C: 90 h × (2 × 0.1 × 0.047 + 4 × 0.014 + 20 × 0.000096) + 640 h × 20 × 0.000096.
   ["boxd", "a", 17.33], ["boxd", "b", 98.99], ["boxd", "c", 7.29],
-  ["agent37", "b", 30.1],
+  ["agent37", "b", 29.6],
   // C: CPU bills at least 20% of 2 vCPU (pricing page, 2026-11-12), so 0.4 core × $0.07 × 90 + 4 × $0.015 × 90
   // + 20 × $0.0002 × 90 + 640 h × 20 GB × $0.07 / 720 = $9.52.
   ["tensorlake", "a", 22], ["tensorlake", "b", 250], ["tensorlake", "c", 9.52],
-  // Runtime Pro $25 whose fee returns as usage (docs 2026-11-23): CPU $0.03/busy-vCPU-h with a 0.1 floor, RAM $0.008/GB-h,
-  // running disk $0.10/GB-month and paused disk $0.18/GB-month (decimal GB, /720). A and C stay under the $25 credit.
-  // A: 166.67 h × (max(0.1, 2×0.5)×$0.03 + 4×$0.008) + 10 GiB as 10.74 GB × $0.10/720 × 166.67 = $10.58 usage → $25.
-  // B: 730 h × (0.4×$0.03 + 8×$0.008) + 50 GiB as 53.69 GB × $0.10/720 × 730 = $60.92, $35.92 over the credit.
-  // C: 90 h × (0.2×$0.03 + 4×$0.008) + 20 GiB as 21.47 GB × ($0.10/720×90 + $0.18/720×640) = $7.12 usage → $25.
-  ["runtime", "a", 25], ["runtime", "b", 60.92], ["runtime", "c", 25],
+  // Runtime Pro $25 whose fee returns as usage (docs 2026-12-14): CPU $0.03/busy-vCPU-h with a 0.25 share floor,
+  // RAM $0.008/GB-h, disk $0.15/GB-month running and paused (decimal GB, /720). A and C stay under the $25 credit.
+  // A: 166.67 h × (max(2×0.25, 2×0.5)×$0.03 + 4×$0.008) + 10 GiB as 10.74 GB × $0.15/720 × 166.67 = $10.70 usage → $25.
+  // B: 730 h × (1.0×$0.03 + 8×$0.008) + 50 GiB as 53.69 GB × $0.15/720 × 730 = $76.78, $51.78 over the credit.
+  //     10% of 4 vCPU is 0.4, below the 1.0 floor (0.25×4), so billed CPU is 1.0 vCPU.
+  // C: 90 h × (0.5×$0.03 + 4×$0.008) + 20 GiB as 21.47 GB × ($0.15/720×730) = $7.49 usage → $25.
+  ["runtime", "a", 25], ["runtime", "b", 76.78], ["runtime", "c", 25],
   // Styne Starter (billing docs, 2026-11-26): $20 fee, 700 VM hours counted at the 4 vCPU / 8 GB size = $22.40 at $0.032;
   // small $0.016/h, default $0.032/h, disk included, paused $0. A: 166.67 h × $0.016 = $2.67 → $20;
   // B: 730 h × $0.032 = $23.36, $0.96 over $22.40 → $20.96; C: 90 h × $0.016 = $1.44 → $20.

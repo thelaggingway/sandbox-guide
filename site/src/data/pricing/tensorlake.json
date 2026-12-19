@@ -1,6 +1,6 @@
 {
   "provider": "tensorlake",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per second on active CPU (at least 20% of allocated vCPU), allocated RAM and disk, drawn from prepaid credits or a $250 Pro plan; a suspended sandbox bills snapshot storage only.",
   "cpu": {
     "rate": 0.07,

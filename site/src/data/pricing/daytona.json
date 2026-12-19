@@ -1,6 +1,6 @@
 {
   "provider": "daytona",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per second on guaranteed cores, memory and disk, with a measured burst above the guarantee; spot is 30% off and Team adds $250 a month.",
   "cpu": {
     "rate": 0.0505,

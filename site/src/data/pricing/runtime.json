@@ -1,23 +1,23 @@
 {
   "provider": "runtime",
-  "checkedOn": "2026-11-23",
-  "summary": "A monthly plan whose fee comes back as usage, then per-second measured CPU with a 100-millicore floor, reserved memory, and stored disk in decimal GB.",
+  "checkedOn": "2026-12-14",
+  "summary": "A monthly plan whose fee comes back as usage, then per-second measured CPU with a quarter-vCPU floor, reserved memory, and stored disk in decimal GB.",
   "cpu": {
     "rate": 0.03,
     "billing": "active",
-    "floor": 0.1
+    "floorShare": 0.25
   },
   "ram": {
     "rate": 0.008
   },
   "disk": {
-    "running": 0.0001388888888888889,
-    "stopped": 0.00025,
+    "running": 0.00020833333333333335,
+    "stopped": 0.00020833333333333335,
     "decimalGB": true
   },
   "between": "kept",
   "egress": {
-    "perGiB": 0.03,
+    "perGiB": 0.04,
     "note": "No free outbound traffic. Every GB a machine sends out is billed; inbound is free. Not priced by the calculator.",
     "url": "https://withruntime.com/docs/pricing"
   },
@@ -46,9 +46,9 @@
     }
   ],
   "notes": [
-    "A paused machine pays only for storage, at the warm rate; a deleted machine costs nothing.",
-    "CPU is billed on use with a 0.1 vCPU floor while running. Memory is billed on what the machine holds, while it runs.",
-    "Running disk is $0.10 per decimal GB per 30-day month (standard); paused storage is $0.18 per GB-month (warm). The hourly rates divide by 720 hours.",
+    "A paused machine pays only for storage, at the same $0.15 per GB-month as running disk; a deleted machine costs nothing.",
+    "CPU is billed on use with a floor of a quarter of each vCPU while running. Memory is billed on what the machine holds, while it runs.",
+    "Disk is $0.15 per decimal GB per 30-day month while running and while paused. The hourly rates divide by 720 hours.",
     "Usage past the plan's included amount is charged as it adds up, at $50, $100, $250, $500, then every $1,000.",
     "There is no free plan. Cancelling, or an unpaid charge, pauses machines; their data is deleted 30 days later."
   ],

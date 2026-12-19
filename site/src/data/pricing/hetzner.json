@@ -1,6 +1,6 @@
 {
   "provider": "hetzner",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "A fixed-size server billed by the hour but never more than its monthly price, from creation until deletion; a powered-off server costs the same as a running one.",
   "shapes": [
     {

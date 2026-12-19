@@ -1,6 +1,6 @@
 {
   "provider": "agent37",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per minute on the shape you reserve, with disk billed every hour until you delete the instance.",
   "cpu": {
     "rate": 0.0010958904109589042,
@@ -10,8 +10,8 @@
     "rate": 0.0009589041095890411
   },
   "disk": {
-    "running": 0.0001232876712328767,
-    "stopped": 0.0001232876712328767
+    "running": 0.00010958904109589041,
+    "stopped": 0.00010958904109589041
   },
   "shapes": [
     {

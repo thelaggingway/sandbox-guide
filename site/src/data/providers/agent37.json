@@ -3,7 +3,7 @@
   "name": "Agent 37",
   "url": "https://www.agent37.com",
   "status": "researched",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "oneLiner": "Hosted Linux computers for agents, sold two ways: a prepaid Cloud API and a one-click personal-agent subscription.",
   "whatItIs": [
     "Agent 37 is an early-stage company (Y Combinator, Fall 2026) running two products under one brand. Agent37 Cloud is a prepaid API for persistent sandboxes: a gVisor container by default, or a full VM as an option, whose whole disk survives between runs and which can sleep when idle.",
@@ -15,14 +15,14 @@
   "sizes": "Four shapes, with 4 vCPU as the ceiling on every type: 2/4, 4/8, 4/16 and 4/32 vCPU/GB. Disk is any whole number of GB inside each default shape's range (up to 80 GB), defaulting to 4, 6, 12 or 24 GB; VM and Performance instances take 2–100 GB on any shape.",
   "billing": {
     "model": "Prepaid wallet, no subscription and no plan fee.",
-    "meter": "Per minute, priced from the shape you reserved: $0.80 per vCPU-month, $0.70 per GB-month, $0.09 per GB-month of disk.",
+    "meter": "Per minute, priced from the shape you reserved: $0.80 per vCPU-month, $0.70 per GB-month, $0.08 per GB-month of disk.",
     "stopped": "Disk only. A sleep checkpoint keeps memory at no extra charge; a stopped instance loses memory and still pays for disk.",
     "planFee": "None on the Cloud API. The personal plans ($3.99 to $99.99 a month) are a separate product.",
     "minimum": "No minimum charge, but creating an instance requires one day of its running cost in the wallet."
   },
   "cost": {
     "A": {
-      "headline": "≈ $1.09 a month",
+      "headline": "≈ $1.07 a month",
       "shape": "2 vCPU / 4 GiB, 4 GB disk (the entry shape), deleted after each task",
       "lines": [
         {
@@ -32,11 +32,11 @@
         },
         {
           "label": "Disk",
-          "arithmetic": "1,000 × 10 min × 4 GB × $0.00000205",
-          "amount": "$0.08"
+          "arithmetic": "1,000 × 10 min × 4 GB × $0.000001826",
+          "amount": "$0.07"
         }
       ],
-      "total": "$1.09",
+      "total": "$1.07",
       "notes": [
         "The requested shape exists exactly, so no substitution is needed.",
         "Boot and provisioning time is not billed; transitional states such as starting and stopping are billed at the full rate.",
@@ -44,49 +44,49 @@
       ]
     },
     "B": {
-      "headline": "≈ $10.60 or $30.10 a month",
+      "headline": "≈ $10.40 or $29.60 a month",
       "shape": "The requested 4 vCPU / 8 GiB / 50 GB box does not exist as a single shape.",
       "lines": [
         {
           "label": "4 vCPU / 8 GB, 20 GB disk (the disk cap on this shape)",
-          "arithmetic": "730 h × (4 × $0.0011 + 8 × $0.00096) + 20 × $0.09",
-          "amount": "$10.60"
+          "arithmetic": "730 h × (4 × $0.0011 + 8 × $0.00096) + 20 × $0.08",
+          "amount": "$10.40"
         },
         {
           "label": "4 vCPU / 32 GB, 50 GB disk (the nearest shape that allows 50 GB)",
-          "arithmetic": "730 h × (4 × $0.0011 + 32 × $0.00096) + 50 × $0.09",
-          "amount": "$30.10"
+          "arithmetic": "730 h × (4 × $0.0011 + 32 × $0.00096) + 50 × $0.08",
+          "amount": "$29.60"
         }
       ],
-      "total": "$10.60 or $30.10",
+      "total": "$10.40 or $29.60",
       "notes": [
-        "A VM, needed for Docker or /dev/kvm, multiplies compute by 2.5: about $23.85 or $68.59.",
-        "Both figures match the vendor's own shape table plus disk at $0.09/GB-month."
+        "A VM, needed for Docker or /dev/kvm, multiplies compute by 2.5: about $23.40 or $67.40.",
+        "Both figures match the vendor's own shape table plus disk at $0.08/GB-month."
       ],
-      "flag": "50 GB of disk forces the 4 vCPU / 32 GB shape on the default type. If 20 GB is enough, the same CPU and RAM cost a third as much; a 4/8 VM with 50 GB is about $26.50."
+      "flag": "50 GB of disk forces the 4 vCPU / 32 GB shape on the default type. If 20 GB is enough, the same CPU and RAM cost a third as much; a 4/8 VM with 50 GB is about $26.00."
     },
     "C": {
-      "headline": "≈ $1.61 or $2.86 a month",
+      "headline": "≈ $1.49 or $2.67 a month",
       "shape": "The requested 2 vCPU / 4 GiB / 20 GB box does not exist on the default type: that shape caps disk at 12 GB. A 2/4 VM can take 20 GB at 2.5× the compute rate.",
       "lines": [
         {
           "label": "2 vCPU / 4 GB, 12 GB disk",
-          "arithmetic": "90 h × $0.00604 + 12 × $0.09 × (720/730)",
-          "amount": "$1.61"
+          "arithmetic": "90 h × $0.00604 + 12 × $0.08 × (720/730)",
+          "amount": "$1.49"
         },
         {
           "label": "4 vCPU / 8 GB, 20 GB disk",
-          "arithmetic": "90 h × $0.01208 + 20 × $0.09 × (720/730)",
-          "amount": "$2.86"
+          "arithmetic": "90 h × $0.01208 + 20 × $0.08 × (720/730)",
+          "amount": "$2.67"
         }
       ],
-      "total": "$1.61 or $2.86",
+      "total": "$1.49 or $2.67",
       "notes": [
         "A 30-day month is 720 hours, so disk is prorated over 720/730 of a month.",
         "At 90 awake hours, disk is two-thirds of the bill in the first option.",
-        "Leaving the same box running all month instead would cost about $5.40."
+        "Leaving the same box running all month instead would cost about $5.28."
       ],
-      "flag": "20 GB is not orderable with 2 vCPU on the default type. The second line buys more CPU and RAM than asked to get the disk; a 2/4 VM with 20 GB would cost about $3.13."
+      "flag": "20 GB is not orderable with 2 vCPU on the default type. The second line buys more CPU and RAM than asked to get the disk; a 2/4 VM with 20 GB would cost about $2.93."
     }
   },
   "company": {
@@ -209,7 +209,7 @@
     "Two pauses with different memory behaviour, both billed at disk only.",
     "Free nightly backups of /home/node with seven restore points.",
     "Managed hosting is the only genuinely one-click personal agent in this set.",
-    "One of the cheapest always-on 4 vCPU sandboxes, at about $10.60 a month on the default type."
+    "One of the cheapest always-on 4 vCPU sandboxes, at about $10.40 a month on the default type."
   ],
   "sources": [
     {

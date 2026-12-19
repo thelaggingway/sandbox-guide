@@ -4,27 +4,26 @@
     "https://www.agent37.com/docs/agents-api/billing": {
       "figures": [
         "$0",
-        "$0.0068",
-        "$0.03",
-        "$0.09",
-        "$0.1624",
-        "$0.36",
+        "$0.0065",
+        "$0.08",
+        "$0.1552",
+        "$0.32",
         "$0.70",
         "$0.80",
-        "$1000",
         "$10000",
         "$12.50",
-        "$15.48",
+        "$15.36",
         "$25",
         "$250",
-        "$27.76",
+        "$27.52",
         "$3",
-        "$4.76",
+        "$4.72",
         "$5",
         "$50",
-        "$9.34"
+        "$500",
+        "$9.28"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://blaxel.ai/pricing": {
       "figures": [
@@ -44,7 +43,7 @@
         "$50",
         "$800"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.boat.dev/pricing": {
       "figures": [
@@ -156,7 +155,7 @@
         "$7.19",
         "$8.30"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://boxd.sh/pricing": {
       "figures": [
@@ -188,7 +187,7 @@
         "€69.35",
         "€8.91"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://developers.cloudflare.com/containers/platform/pricing/": {
       "figures": [
@@ -200,7 +199,7 @@
         "$0.05",
         "$5"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://e2b.dev/pricing": {
       "figures": [
@@ -213,8 +212,12 @@
         "$0.000028",
         "$0.0000360",
         "$0.000056",
+        "$0.0000720",
         "$0.000084",
         "$0.000112",
+        "$0.0001440",
+        "$0.000224",
+        "$0.000448",
         "$100",
         "$1000",
         "$109",
@@ -225,7 +228,7 @@
         "$5",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://instabox.sh/pricing": {
       "figures": [
@@ -235,6 +238,7 @@
         "$0.004",
         "$0.02",
         "$0.49",
+        "$0.59",
         "$0.64",
         "$0.99",
         "$100",
@@ -244,7 +248,7 @@
         "$3.00",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://lizard.build/docs/platform/limits": {
       "figures": [
@@ -256,7 +260,7 @@
         "$0.1296",
         "$0.14"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://lizard.build/pricing": {
       "figures": [
@@ -278,22 +282,29 @@
         "$5",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://modal.com/pricing": {
       "figures": [
         "$0",
+        "$0.000005",
+        "$0.00000667",
         "$0.000013",
+        "$0.00001389",
         "$0.000020",
+        "$0.00003942",
         "$0.000412",
         "$0.000446",
         "$0.00200",
+        "$0.003",
         "$0.005",
         "$0.0075",
         "$0.01",
+        "$0.0207",
         "$0.02365",
         "$0.02565",
         "$0.03",
+        "$0.06",
         "$0.09",
         "$0.15",
         "$0.20",
@@ -301,6 +312,7 @@
         "$0.26",
         "$0.27",
         "$0.30",
+        "$0.36",
         "$0.375",
         "$0.446",
         "$0.45",
@@ -328,7 +340,7 @@
         "$5400",
         "$6.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://cloud.morph.so/web/subscribe": {
       "figures": [
@@ -340,16 +352,16 @@
         "$40",
         "$50"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://withruntime.com/docs/pricing": {
       "figures": [
         "$0",
         "$0.008",
         "$0.03",
-        "$0.092",
-        "$0.10",
-        "$0.18",
+        "$0.04",
+        "$0.047",
+        "$0.15",
         "$100",
         "$1000",
         "$110",
@@ -362,7 +374,7 @@
         "$575",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://sandboxer.com/pricing": {
       "figures": [
@@ -421,7 +433,6 @@
         "$0.7334",
         "$13.16",
         "$132.01",
-        "$15000",
         "$17.55",
         "$1922",
         "$198.01",
@@ -448,7 +459,7 @@
         "$8.78",
         "$962"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://vercel.com/docs/sandbox/pricing": {
       "figures": [
@@ -474,7 +485,7 @@
         "$0.8832",
         "$20"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.tensorlake.ai/pricing": {
       "figures": [
@@ -504,7 +515,7 @@
         "$52.50",
         "$75.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.tensorlake.ai/platform/billing": {
       "figures": [
@@ -521,7 +532,7 @@
         "$250",
         "$5"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.tensorlake.ai/faqs/pricing-limits-faq": {
       "figures": [
@@ -538,7 +549,7 @@
         "$250",
         "$5"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.digitalocean.com/pricing/droplets": {
       "figures": [
@@ -609,7 +620,7 @@
         "$84.00",
         "$96.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.digitalocean.com/products/droplets/details/pricing/": {
       "figures": [
@@ -640,13 +651,13 @@
         "$49.36",
         "$6.17"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.digitalocean.com/products/volumes/details/pricing/": {
       "figures": [
         "$0.10"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.hetzner.com/cloud/regular-performance/": {
       "figures": [
@@ -692,11 +703,11 @@
         "€7.40",
         "€7.99",
         "€85.49",
-        "€85.70",
+        "€86.70",
         "€9.99",
         "€93.99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.hetzner.com/cloud/billing/faq": {
       "figures": [
@@ -707,7 +718,7 @@
         "€0.658",
         "€3.29"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.hetzner.com/cloud/servers/primary-ips/overview": {
       "figures": [
@@ -716,7 +727,7 @@
         "€0.0008",
         "€0.50"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.hostinger.com/vps-hosting": {
       "figures": [
@@ -734,7 +745,7 @@
         "$623.76",
         "$8.79"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.freestyle.sh/docs/vms/pricing-and-limits": {
       "figures": [
@@ -747,7 +758,7 @@
         "$50",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.freestyle.sh/pricing.md": {
       "figures": [
@@ -760,7 +771,7 @@
         "$50",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.freestyle.sh/pricing": {
       "figures": [
@@ -773,7 +784,7 @@
         "$50",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://hostup.se/legal/terms-of-service-en.pdf": {
       "figures": [
@@ -784,7 +795,7 @@
         "$78",
         "$8"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.hetzner.com/cloud/cost-optimized/": {
       "figures": [
@@ -809,9 +820,9 @@
         "€5.99",
         "€6.49",
         "€8.99",
-        "€85.70"
+        "€86.70"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://website-price-api.hetzner.com/api/v1/products/CLOUD_124": {
       "figures": [
@@ -832,7 +843,7 @@
         "SIN:prices.monthly=26.49EUR",
         "SIN:prices.monthly=30.99USD"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://cart.hostinger.com/api/v1/catalog/hostingercom-vps-kvm1?brand_name=hostinger.com&currency_code=USD": {
       "figures": [
@@ -1011,7 +1022,7 @@
         "hostingercom-vpslicense-webuzopersonal-usd-5y:price=12000USD",
         "hostingercom-vpslicense-webuzopersonal-usd-6m:price=1200USD"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://cart.hostinger.com/api/v1/catalog/hostingercom-vps-kvm2?brand_name=hostinger.com&currency_code=USD": {
       "figures": [
@@ -1190,7 +1201,7 @@
         "hostingercom-vpslicense-webuzopersonal-usd-5y:price=12000USD",
         "hostingercom-vpslicense-webuzopersonal-usd-6m:price=1200USD"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://cart.hostinger.com/api/v1/catalog/hostingercom-vps-kvm4?brand_name=hostinger.com&currency_code=USD": {
       "figures": [
@@ -1369,7 +1380,7 @@
         "hostingercom-vpslicense-webuzopersonal-usd-5y:price=12000USD",
         "hostingercom-vpslicense-webuzopersonal-usd-6m:price=1200USD"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://cart.hostinger.com/api/v1/catalog/hostingercom-vps-kvm8?brand_name=hostinger.com&currency_code=USD": {
       "figures": [
@@ -1548,7 +1559,7 @@
         "hostingercom-vpslicense-webuzopersonal-usd-5y:price=12000USD",
         "hostingercom-vpslicense-webuzopersonal-usd-6m:price=1200USD"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://cloud.hostup.se/api/v2/products/vps": {
       "figures": [
@@ -1623,7 +1634,7 @@
         "vps-xxl:configurableOptions.pricing.amount=1SEK",
         "vps-xxl:configurableOptions.pricing.amount=5.94SEK"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://aws.amazon.com/lightsail/pricing/": {
       "figures": [
@@ -1754,7 +1765,7 @@
         "$96",
         "$980"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-bundles.html": {
       "figures": [
@@ -1846,7 +1857,7 @@
         "$9.50",
         "$96.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html": {
       "figures": [
@@ -1866,7 +1877,7 @@
         "$5",
         "$9.50"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonLightsail/current/us-east-1/index.json": {
       "figures": [
@@ -1993,7 +2004,7 @@
         "$5.64516",
         "$5.65054"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-faq-data-transfer-allowance.html": {
       "figures": [
@@ -2010,7 +2021,7 @@
         "$5",
         "$7"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://us.ovhcloud.com/vps/": {
       "figures": [
@@ -2020,7 +2031,7 @@
         "$4.54",
         "$8.50"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://api.us.ovhcloud.com/1.0/order/catalog/public/vps?ovhSubsidiary=US": {
       "figures": [
@@ -2371,14 +2382,14 @@
         "$9816.00",
         "$99.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://techdocs.akamai.com/cloud-computing/docs/understanding-how-billing-works": {
       "figures": [
         "$5",
         "$50.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://api.linode.com/v4/linode/types": {
       "figures": [
@@ -2904,22 +2915,18 @@
         "id-cgk:monthly=94.39",
         "id-cgk:monthly=96"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.vultr.com/support/platform/billing/does-vultr-charge-for-stored-snapshots": {
       "figures": [
         "$0.05"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://api.vultr.com/v2/plans?per_page=500": {
       "figures": [
         "vc2-16c-64gb:hourly_cost=0.438",
         "vc2-16c-64gb:hourly_cost_preemptible=0.438",
-        "vc2-16c-64gb:location_cost.sao.hourly_cost=0.658",
-        "vc2-16c-64gb:location_cost.sao.hourly_cost_preemptible=0.658",
-        "vc2-16c-64gb:location_cost.sao.monthly_cost=480",
-        "vc2-16c-64gb:location_cost.sao.monthly_cost_preemptible=480",
         "vc2-16c-64gb:monthly_cost=320",
         "vc2-16c-64gb:monthly_cost_preemptible=320",
         "vc2-1c-0.5gb-free:hourly_cost=0",
@@ -3026,18 +3033,18 @@
         "vcg-b200-248c-2826g-1536vram-roce:hourly_cost_preemptible=25.6",
         "vcg-b200-248c-2826g-1536vram-roce:monthly_cost=45696",
         "vcg-b200-248c-2826g-1536vram-roce:monthly_cost_preemptible=17203.2",
-        "vcg-b200-248c-2826g-1536vram:hourly_cost=68",
-        "vcg-b200-248c-2826g-1536vram:hourly_cost_preemptible=25.6",
-        "vcg-b200-248c-2826g-1536vram:monthly_cost=45696",
-        "vcg-b200-248c-2826g-1536vram:monthly_cost_preemptible=17203.2",
-        "vcg-h100-216c-1914gb-640vram:hourly_cost=23.92",
-        "vcg-h100-216c-1914gb-640vram:hourly_cost_preemptible=18.4",
-        "vcg-h100-216c-1914gb-640vram:monthly_cost=16074.24",
-        "vcg-h100-216c-1914gb-640vram:monthly_cost_preemptible=12364.8",
+        "vcg-b200-248c-2826g-1536vram:hourly_cost=67.92",
+        "vcg-b200-248c-2826g-1536vram:hourly_cost_preemptible=67.92",
+        "vcg-b200-248c-2826g-1536vram:monthly_cost=48902.4",
+        "vcg-b200-248c-2826g-1536vram:monthly_cost_preemptible=48902.4",
+        "vcg-h100-216c-1914gb-640vram:hourly_cost=35.6",
+        "vcg-h100-216c-1914gb-640vram:hourly_cost_preemptible=35.6",
+        "vcg-h100-216c-1914gb-640vram:monthly_cost=25276",
+        "vcg-h100-216c-1914gb-640vram:monthly_cost_preemptible=25276",
         "vcg-l40s-16c-180g-48vram:hourly_cost=1.671",
         "vcg-l40s-16c-180g-48vram:hourly_cost_preemptible=1.671",
-        "vcg-l40s-16c-180g-48vram:monthly_cost=1122.91",
-        "vcg-l40s-16c-180g-48vram:monthly_cost_preemptible=1122.91",
+        "vcg-l40s-16c-180g-48vram:monthly_cost=1203.12",
+        "vcg-l40s-16c-180g-48vram:monthly_cost_preemptible=1203.12",
         "vcg-l40s-32c-375g-96vram:hourly_cost=3.342",
         "vcg-l40s-32c-375g-96vram:hourly_cost_preemptible=3.342",
         "vcg-l40s-32c-375g-96vram:monthly_cost=2245.82",
@@ -3046,14 +3053,14 @@
         "vcg-l40s-64c-750g-192vram:hourly_cost_preemptible=6.684",
         "vcg-l40s-64c-750g-192vram:monthly_cost=4491.65",
         "vcg-l40s-64c-750g-192vram:monthly_cost_preemptible=4491.65",
-        "vcg-mi325x-252c-2872g-1536vram:hourly_cost=36.92",
-        "vcg-mi325x-252c-2872g-1536vram:hourly_cost_preemptible=16",
-        "vcg-mi325x-252c-2872g-1536vram:monthly_cost=24810.24",
-        "vcg-mi325x-252c-2872g-1536vram:monthly_cost_preemptible=10752",
-        "vcg-mi355x-252c-2872g-2304vram:hourly_cost=20.72",
-        "vcg-mi355x-252c-2872g-2304vram:hourly_cost_preemptible=20.72",
-        "vcg-mi355x-252c-2872g-2304vram:monthly_cost=15125.6",
-        "vcg-mi355x-252c-2872g-2304vram:monthly_cost_preemptible=15125.6",
+        "vcg-mi325x-252c-2872g-1536vram:hourly_cost=37.2",
+        "vcg-mi325x-252c-2872g-1536vram:hourly_cost_preemptible=37.2",
+        "vcg-mi325x-252c-2872g-1536vram:monthly_cost=26784",
+        "vcg-mi325x-252c-2872g-1536vram:monthly_cost_preemptible=26784",
+        "vcg-mi355x-252c-2872g-2304vram:hourly_cost=57.52",
+        "vcg-mi355x-252c-2872g-2304vram:hourly_cost_preemptible=57.52",
+        "vcg-mi355x-252c-2872g-2304vram:monthly_cost=41414.4",
+        "vcg-mi355x-252c-2872g-2304vram:monthly_cost_preemptible=41414.4",
         "vhf-12c-48gb:hourly_cost=0.351",
         "vhf-12c-48gb:hourly_cost_preemptible=0.351",
         "vhf-12c-48gb:monthly_cost=256",
@@ -3112,10 +3119,6 @@
         "vhf-4c-16gb:monthly_cost_preemptible=96",
         "vhf-6c-24gb:hourly_cost=0.197",
         "vhf-6c-24gb:hourly_cost_preemptible=0.197",
-        "vhf-6c-24gb:location_cost.sao.hourly_cost=0.296",
-        "vhf-6c-24gb:location_cost.sao.hourly_cost_preemptible=0.296",
-        "vhf-6c-24gb:location_cost.sao.monthly_cost=216",
-        "vhf-6c-24gb:location_cost.sao.monthly_cost_preemptible=216",
         "vhf-6c-24gb:monthly_cost=144",
         "vhf-6c-24gb:monthly_cost_preemptible=144",
         "vhf-8c-32gb:hourly_cost=0.263",
@@ -3566,6 +3569,78 @@
         "voc-s-8c-64gb-1920s-amd:location_cost.sao.monthly_cost_preemptible=930",
         "voc-s-8c-64gb-1920s-amd:monthly_cost=620",
         "voc-s-8c-64gb-1920s-amd:monthly_cost_preemptible=620",
+        "vx1-c-16c-32g-960s:hourly_cost=0.452",
+        "vx1-c-16c-32g-960s:hourly_cost_preemptible=0.452",
+        "vx1-c-16c-32g-960s:monthly_cost=329.6",
+        "vx1-c-16c-32g-960s:monthly_cost_preemptible=329.6",
+        "vx1-c-16c-32g:hourly_cost=0.32",
+        "vx1-c-16c-32g:hourly_cost_preemptible=0.32",
+        "vx1-c-16c-32g:monthly_cost=233.6",
+        "vx1-c-16c-32g:monthly_cost_preemptible=233.6",
+        "vx1-c-192c-384g-11520s:hourly_cost=5.418",
+        "vx1-c-192c-384g-11520s:hourly_cost_preemptible=5.418",
+        "vx1-c-192c-384g-11520s:monthly_cost=3955.2",
+        "vx1-c-192c-384g-11520s:monthly_cost_preemptible=3955.2",
+        "vx1-c-192c-384g:hourly_cost=3.84",
+        "vx1-c-192c-384g:hourly_cost_preemptible=3.84",
+        "vx1-c-192c-384g:monthly_cost=2803.2",
+        "vx1-c-192c-384g:monthly_cost_preemptible=2803.2",
+        "vx1-c-2c-4g-120s:hourly_cost=0.056",
+        "vx1-c-2c-4g-120s:hourly_cost_preemptible=0.056",
+        "vx1-c-2c-4g-120s:monthly_cost=41.2",
+        "vx1-c-2c-4g-120s:monthly_cost_preemptible=41.2",
+        "vx1-c-2c-4g:hourly_cost=0.04",
+        "vx1-c-2c-4g:hourly_cost_preemptible=0.04",
+        "vx1-c-2c-4g:monthly_cost=29.2",
+        "vx1-c-2c-4g:monthly_cost_preemptible=29.2",
+        "vx1-c-32c-64g-1920s:hourly_cost=0.903",
+        "vx1-c-32c-64g-1920s:hourly_cost_preemptible=0.903",
+        "vx1-c-32c-64g-1920s:monthly_cost=659.2",
+        "vx1-c-32c-64g-1920s:monthly_cost_preemptible=659.2",
+        "vx1-c-32c-64g:hourly_cost=0.64",
+        "vx1-c-32c-64g:hourly_cost_preemptible=0.64",
+        "vx1-c-32c-64g:monthly_cost=467.2",
+        "vx1-c-32c-64g:monthly_cost_preemptible=467.2",
+        "vx1-c-48c-96g-2880s:hourly_cost=1.35452",
+        "vx1-c-48c-96g-2880s:hourly_cost_preemptible=1.35452",
+        "vx1-c-48c-96g-2880s:monthly_cost=988.8",
+        "vx1-c-48c-96g-2880s:monthly_cost_preemptible=988.8",
+        "vx1-c-48c-96g:hourly_cost=0.96",
+        "vx1-c-48c-96g:hourly_cost_preemptible=0.96",
+        "vx1-c-48c-96g:monthly_cost=700.8",
+        "vx1-c-48c-96g:monthly_cost_preemptible=700.8",
+        "vx1-c-4c-8g-240s:hourly_cost=0.113",
+        "vx1-c-4c-8g-240s:hourly_cost_preemptible=0.113",
+        "vx1-c-4c-8g-240s:monthly_cost=82.4",
+        "vx1-c-4c-8g-240s:monthly_cost_preemptible=82.4",
+        "vx1-c-4c-8g:hourly_cost=0.08",
+        "vx1-c-4c-8g:hourly_cost_preemptible=0.08",
+        "vx1-c-4c-8g:monthly_cost=58.4",
+        "vx1-c-4c-8g:monthly_cost_preemptible=58.4",
+        "vx1-c-64c-128g-3840s:hourly_cost=1.806",
+        "vx1-c-64c-128g-3840s:hourly_cost_preemptible=1.806",
+        "vx1-c-64c-128g-3840s:monthly_cost=1318.4",
+        "vx1-c-64c-128g-3840s:monthly_cost_preemptible=1318.4",
+        "vx1-c-64c-128g:hourly_cost=1.28",
+        "vx1-c-64c-128g:hourly_cost_preemptible=1.28",
+        "vx1-c-64c-128g:monthly_cost=934.4",
+        "vx1-c-64c-128g:monthly_cost_preemptible=934.4",
+        "vx1-c-8c-16g-480s:hourly_cost=0.226",
+        "vx1-c-8c-16g-480s:hourly_cost_preemptible=0.226",
+        "vx1-c-8c-16g-480s:monthly_cost=164.8",
+        "vx1-c-8c-16g-480s:monthly_cost_preemptible=164.8",
+        "vx1-c-8c-16g:hourly_cost=0.16",
+        "vx1-c-8c-16g:hourly_cost_preemptible=0.16",
+        "vx1-c-8c-16g:monthly_cost=116.8",
+        "vx1-c-8c-16g:monthly_cost_preemptible=116.8",
+        "vx1-c-96c-192g-5760s:hourly_cost=2.709",
+        "vx1-c-96c-192g-5760s:hourly_cost_preemptible=2.709",
+        "vx1-c-96c-192g-5760s:monthly_cost=1977.6",
+        "vx1-c-96c-192g-5760s:monthly_cost_preemptible=1977.6",
+        "vx1-c-96c-192g:hourly_cost=1.92",
+        "vx1-c-96c-192g:hourly_cost_preemptible=1.92",
+        "vx1-c-96c-192g:monthly_cost=1401.6",
+        "vx1-c-96c-192g:monthly_cost_preemptible=1401.6",
         "vx1-g-16c-64g-960s:hourly_cost=0.612",
         "vx1-g-16c-64g-960s:hourly_cost_preemptible=0.612",
         "vx1-g-16c-64g-960s:monthly_cost=446.76",
@@ -3711,7 +3786,7 @@
         "vx1-m-96c-768gb:monthly_cost=2803.2",
         "vx1-m-96c-768gb:monthly_cost_preemptible=2803.2"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.scaleway.com/en/pricing/virtual-instances/": {
       "figures": [
@@ -3999,7 +4074,7 @@
         "€98.98",
         "€992.50"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.scaleway.com/en/pricing/storage/": {
       "figures": [
@@ -4023,7 +4098,7 @@
         "€499",
         "€9000"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.scaleway.com/en/pricing/network/": {
       "figures": [
@@ -4080,7 +4155,7 @@
         "€9000",
         "€99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.scaleway.com/en/blog/a-transparent-update-on-scaleway-pricing/": {
       "figures": [
@@ -4220,13 +4295,13 @@
         "€679.99",
         "€739.99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.scaleway.com/en/docs/billing/faq/": {
       "figures": [
         "€0"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.boat.dev/limits": {
       "figures": [
@@ -4243,7 +4318,7 @@
         "$500",
         "$80"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.daytona.com/pricing": {
       "figures": [
@@ -4274,7 +4349,7 @@
         "$50",
         "$91"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.daytona.com/docs/billing.md": {
       "figures": [
@@ -4305,7 +4380,9 @@
         "$0.49",
         "$0.50",
         "$0.572",
+        "$0.59",
         "$0.64",
+        "$0.692",
         "$0.765",
         "$0.99",
         "$1.10",
@@ -4321,7 +4398,7 @@
         "$3.68",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://lizard.build/docs/platform/billing": {
       "figures": [
@@ -4343,7 +4420,7 @@
         "$5",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://tierhive.com/": {
       "figures": [
@@ -4359,7 +4436,7 @@
         "$3.37",
         "$5.44"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://tierhive.com/api/pricing.php": {
       "figures": [
@@ -4392,21 +4469,19 @@
         ":network_tiers.token_cost_per_hour=0.000020",
         ":network_tiers.token_cost_per_hour=0.000030"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://lowendspirit.com/discussion/11534/tierhive-19-locations-build-your-own-vps-plan-from-0-10-p-month-or-0-000135-per-hour": {
       "figures": [
         "$0.000135",
         "$0.10",
         "$10",
-        "$140",
+        "$11",
         "$3",
         "$5",
-        "$5.50",
-        "$50",
-        "£15"
+        "$9.99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://tierhive.com/blog/general/what-is-an-hourly-vps-and-why-you-might-want-one": {
       "figures": [
@@ -4423,7 +4498,7 @@
         "$5",
         "$5.00"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://www.daytona.com/pricing.md": {
       "figures": [
@@ -4465,23 +4540,22 @@
         "$7.49",
         "$8.99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.hosthatch.com/api/orders-and-payment/": {
       "figures": [
         "$4",
         "$500"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://withruntime.com/docs/reference/pricing": {
       "figures": [
         "$0",
-        "$0.001",
         "$0.008",
         "$0.03",
-        "$0.10",
-        "$0.18",
+        "$0.04",
+        "$0.15",
         "$100",
         "$1000",
         "$110",
@@ -4495,25 +4569,28 @@
         "$575",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://withruntime.com/pricing": {
       "figures": [
         "$0",
-        "$0.001",
+        "$0.0075",
         "$0.008",
         "$0.03",
-        "$0.10",
-        "$0.18",
+        "$0.04",
+        "$0.15",
         "$100",
         "$1000",
+        "$107",
         "$11",
         "$110",
+        "$113",
         "$2499",
         "$25",
         "$250",
         "$2575",
         "$3000",
+        "$34",
         "$499",
         "$5",
         "$50",
@@ -4521,10 +4598,13 @@
         "$501",
         "$510",
         "$575",
+        "$67",
+        "$70",
         "$76",
+        "$79",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.styne.ai/billing.md": {
       "figures": [
@@ -4541,7 +4621,7 @@
         "$5",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://styne.ai/pricing": {
       "figures": [
@@ -4558,13 +4638,13 @@
         "$93",
         "$99"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     },
     "https://docs.styne.ai/pause-tiers.md": {
       "figures": [
         "$0"
       ],
-      "seen": "2026-12-07"
+      "seen": "2026-12-14"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "provider": "e2b",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "Per second on allocated vCPU and memory while running; paused sandboxes cost nothing.",
   "cpu": {
     "rate": 0.0504,

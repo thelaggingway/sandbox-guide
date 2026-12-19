@@ -1,6 +1,47 @@
 {
   "changes": [
     {
+      "date": "2026-12-14",
+      "title": "Runtime raised disk to $0.15/GB-month and billed CPU at a quarter of each vCPU",
+      "provider": "runtime",
+      "what": "Runtime's usage table (price card 2.1, settled 8 December 2026) now bills disk at $0.15 per decimal GB-month while running and while paused, replacing $0.10 running and $0.18 paused. CPU is still $0.03 per active vCPU-hour, but the floor is a quarter of each vCPU while the machine runs, not a flat 0.1 vCPU. Memory stays $0.008 per GB-hour. Outbound traffic rose from $0.03 to $0.04 per GB. Plan fees are unchanged. Workload B at 10% busy is now $76.78 on Pro (was $60.92), because 10% of 4 vCPU sits below the 1.0 vCPU floor; A and C still fit the $25 included usage. The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://withruntime.com/docs/pricing",
+          "quote": "Running Its disk, on its size $0.15 per GB-month Paused The bytes it stores $0.15 per GB-month Any Traffic it sends out $0.04 per GB",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://withruntime.com/docs/pricing",
+          "quote": "While it runs, it is billed at least a quarter of each vCPU.",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://withruntime.com/docs/reference/pricing",
+          "quote": "Storage Disk $0.15 per GB-month Bytes of disk reserved while running, else bytes stored",
+          "confidence": "docs-confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Agent 37 cut disk from $0.09 to $0.08 per GB-month",
+      "provider": "agent37",
+      "what": "Agent 37's Cloud API billing page now lists disk at $0.08 per GB-month (was $0.09). vCPU stays $0.80 per month and RAM $0.70 per GB-month. The published always-on shape prices moved with it: 2/4 is $4.72, 4/8 is $9.28, 4/16 is $15.36 and 4/32 is $27.52. Workload B on the 4/32 shape with 50 GB of disk is $29.60 (was $30.10). The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://www.agent37.com/docs/agents-api/billing",
+          "quote": "Disk | $0.08 per GB per month",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://www.agent37.com/docs/agents-api/billing",
+          "quote": "4 vCPU / 8 GB RAM / 2-20 GB disk | $9.28",
+          "confidence": "docs-confirmed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "title": "Boat moved xlarge to the $250 plan and added extra included time on paid plans",
       "provider": "boat",

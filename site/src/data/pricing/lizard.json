@@ -1,6 +1,6 @@
 {
   "provider": "lizard",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-14",
   "summary": "A flat hourly price per size, idle time included, from a $19 plan that comes back as usage.",
   "shapes": [
     {
