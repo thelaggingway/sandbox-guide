@@ -1,6 +1,29 @@
 {
   "changes": [
     {
+      "date": "2026-12-21",
+      "title": "Styne added a 1 vCPU / 2 GiB size at $0.008 an hour",
+      "provider": "styne",
+      "what": "Styne's changelog on 8 December 2026 added size xsmall (1 vCPU / 2 GiB / 51 GiB) at $0.008 an hour, billed per second like the other sizes. An hour on xsmall counts as a quarter of an included VM hour at the 4 vCPU / 8 GiB size. Existing size rates are unchanged: small $0.016, default $0.032, large $0.064, xlarge $0.128. Workloads A, B and C still pick small or default, so their totals stay $20 / $20.96 / $20 on Starter. The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://docs.styne.ai/changelog.md",
+          "quote": "**A 1 vCPU / 2 GiB size**, `size: \"xsmall\"`; a create that asks for `cpuCount: 1` or at most 2 GiB gets it",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://docs.styne.ai/billing.md",
+          "quote": "Sandbox hours are counted at the 4 vCPU / 8 GiB size: an hour on xsmall uses a quarter of an hour, on small half an hour, on large two, on xlarge four.",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://docs.styne.ai/limits.md",
+          "quote": "| `xsmall` | 1 | 2 GiB | 51 GiB |",
+          "confidence": "docs-confirmed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "Runtime raised disk to $0.15/GB-month and billed CPU at a quarter of each vCPU",
       "provider": "runtime",
