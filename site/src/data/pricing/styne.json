@@ -1,8 +1,15 @@
 {
   "provider": "styne",
-  "checkedOn": "2026-12-14",
+  "checkedOn": "2026-12-21",
   "summary": "A monthly plan with included VM hours, then a flat hourly price per size, billed per second while running; paused costs nothing.",
   "shapes": [
+    {
+      "name": "xsmall",
+      "vcpu": 1,
+      "ram": 2,
+      "disk": 51,
+      "hourly": 0.008
+    },
     {
       "name": "small",
       "vcpu": 2,
@@ -75,8 +82,8 @@
     }
   ],
   "notes": [
-    "Included VM hours are counted at the 4 vCPU / 8 GB size: an hour on small uses half an included hour, on large two, on xlarge four (since 26 November 2026). Because every size's rate is proportional, the calculator treats each plan's hours as their dollar value at the overage rates.",
-    "Disk is not charged separately: each size comes with its disk (51, 51, 111 or 251 GiB). Saved snapshots and volumes are billed at a stored-GiB rate that is $0 today; no future price is announced.",
+    "Included VM hours are counted at the 4 vCPU / 8 GB size: an hour on xsmall uses a quarter of an included hour, on small half an hour, on large two, on xlarge four (since 26 November 2026; xsmall added 8 December 2026). Because every size's rate is proportional, the calculator treats each plan's hours as their dollar value at the overage rates.",
+    "Disk is not charged separately: each size comes with its disk (51, 51, 51, 111 or 251 GiB). Saved snapshots and volumes are billed at a stored-GiB rate that is $0 today; no future price is announced.",
     "A paused sandbox is charged $0 on the pricing and billing pages, but the same billing page also says a paused sandbox is \"metered at its pause tier's rate\", and no tier rate is published. The calculator uses $0.",
     "A sandbox lives at most 86,400 seconds (24 hours) per timeout. Staying on longer needs a call to /timeout or /refreshes before each deadline; the calculator does not model that loop.",
     "There is no plan without a fee: an account with no trial or plan cannot start a sandbox. Browser hours (350, 2,500 or 7,500 included, then $0.04 an hour) are a separate meter and not priced here."
