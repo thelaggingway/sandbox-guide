@@ -1,6 +1,6 @@
 {
   "provider": "lizard",
-  "checkedOn": "2026-12-14",
+  "checkedOn": "2026-12-28",
   "summary": "A flat hourly price per size, idle time included, from a $19 plan that comes back as usage.",
   "shapes": [
     {
@@ -31,7 +31,7 @@
   "between": "kept",
   "egress": {
     "perGiB": null,
-    "note": "No price is published beyond the allowance; Lizard asks you to contact it first.",
+    "note": "Sandbox egress has no separate per-GB charge. The included allowance is 2 TB per account over a rolling 30 days; contact Lizard before going over. Not priced by the calculator.",
     "url": "https://lizard.build/docs/platform/limits",
     "included": "2 TB per account over a rolling 30 days"
   },
@@ -47,17 +47,22 @@
       "credit": 99
     },
     {
-      "name": "Pro 20x",
+      "name": "Pro 10x",
+      "fee": 199,
+      "credit": 199
+    },
+    {
+      "name": "Pro 25x",
       "fee": 499,
       "credit": 499
     }
   ],
   "notes": [
-    "Between sessions the machine is paused, not stopped: a stopped sandbox is deleted. No storage charge for a paused sandbox is published.",
+    "Between sessions the machine is paused, not stopped: a stopped sandbox is deleted. A paused sandbox and each snapshot bill used disk at $0.14 per GB-month, the same as a volume.",
     "Extra disk is a volume at $0.14 per GB-month of used space.",
-    "Sandbox egress is included up to 2 TB per rolling 30 days; the price beyond that is not published.",
-    "Mini (1 vCPU / 2 GB / 5 GB, $0.0081 an hour) is left off this card: it starts only from four templates and cannot take a volume, which the calculator cannot express. The pricing page also lists a Nano size (0.5 vCPU / 1 GB, $0.00405 an hour) that the docs, SDK and CLI do not.",
-    "Pro 5x ($99) and Pro 20x ($499) include the same amount of usage as their fee and raise the vCPU running at once from 40 to 220 or 1,200; they never lower a bill, so the calculator lands on Pro unless you need the higher limits."
+    "Sandbox egress is included up to 2 TB per rolling 30 days with no separate per-GB charge; contact Lizard before going over. Apps, databases and object storage bill outgoing traffic at $0.045 per GB from the first byte, which this card does not price.",
+    "Mini (1 vCPU / 2 GB / 10 GB, $0.0081 an hour) is left off this card: it starts only from four templates and cannot take a volume, which the calculator cannot express. Nano (0.5 vCPU / 1 GB / 5 GB, $0.00405 an hour) is on the pricing and limits pages.",
+    "Pro 5x ($99), Pro 10x ($199) and Pro 25x ($499) include the same amount of usage as their fee and raise the vCPU running at once from 60 to 330, 660 or 1,800; they never lower a bill, so the calculator lands on Pro unless you need the higher limits."
   ],
   "sources": [
     {

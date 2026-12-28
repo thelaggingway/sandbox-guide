@@ -1,6 +1,60 @@
 {
   "changes": [
     {
+      "date": "2026-12-28",
+      "title": "Lizard split Pro 20x into Pro 10x and Pro 25x",
+      "provider": "lizard",
+      "what": "Lizard's billing and pricing pages now list four self-serve plans: Pro $19, Pro 5x $99, Pro 10x $199 and Pro 25x $499, each including its fee as usage. Pro 20x at $499 is gone. Concurrent sandbox vCPU rose to 60 / 330 / 660 / 1,800. Sandbox hourly rates did not move, so workloads A, B and C stay on Pro. A paused sandbox and each snapshot now bill used disk at $0.14 per GB-month. The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://lizard.build/docs/platform/billing",
+          "quote": "Lizard has four self-serve plans: Pro at $19 a month, Pro 5x at $99, Pro 10x at $199 and Pro 25x at $499.",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://lizard.build/docs/platform/limits",
+          "quote": "Pro runs up to 60 vCPU of sandboxes at once, Pro 5x 330, Pro 10x 660 and Pro 25x 1,800.",
+          "confidence": "docs-confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Styne added a 1 vCPU xsmall size at $0.008 an hour",
+      "provider": "styne",
+      "what": "Styne's changelog for 8 December 2026 added size xsmall (1 vCPU / 2 GiB / 51 GiB) at $0.008 an hour. Included VM hours count an xsmall hour as a quarter of a default hour. Existing small, default, large and xlarge rates and plan fees did not change, so A, B and C stay on Starter. Paused sandboxes remain $0. The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://docs.styne.ai/changelog.md",
+          "quote": "A 1 vCPU / 2 GiB size, size: \"xsmall\"; a create that asks for cpuCount: 1 or at most 2 GiB gets it",
+          "confidence": "docs-confirmed"
+        },
+        {
+          "url": "https://docs.styne.ai/billing.md",
+          "quote": "xsmall | 1, 2 GiB | $0.008",
+          "confidence": "docs-confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Scaleway dollar figures fell with the euro",
+      "provider": "scaleway",
+      "what": "Scaleway's euro list prices for DEV1, PLAY2, BASIC2, BASIC3 and the rest of this card did not move. The USD figures here are that list multiplied by the ECB reference rate for 24 December 2026, 1 EUR = 1.0695 USD (was 1.1130 on 29 October 2026). Workload A is $28.34 (was $29.49), B $42.43 (was $44.15), C $7.88 (was $8.20). The date is when this guide checked.",
+      "sources": [
+        {
+          "url": "https://www.scaleway.com/en/pricing/virtual-instances/",
+          "quote": "DEV1-S: \u20ac0.00898 /HOUR",
+          "confidence": "pricing-page"
+        },
+        {
+          "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+          "quote": "currency='USD' rate='1.0695'",
+          "confidence": "docs-confirmed"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "Runtime raised disk to $0.15/GB-month and billed CPU at a quarter of each vCPU",
       "provider": "runtime",
