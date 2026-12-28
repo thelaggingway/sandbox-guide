@@ -60,7 +60,12 @@ const handWorked: [string, "a" | "b" | "c", number][] = [
   ["linode", "a", 36], ["linode", "b", 48], ["linode", "c", 24],
   ["vultr", "a", 29.76], ["vultr", "b", 40], ["vultr", "c", 20],
   ["contabo", "a", 6.6], ["contabo", "b", 6.6], ["contabo", "c", 6.6],
-  ["scaleway", "a", 29.49], ["scaleway", "b", 44.15], ["scaleway", "c", 8.2],
+  // Scaleway USD = EUR list × ECB 24 Dec 2026 1.0695. DEV1-M $0.0216039/h, DEV1-L $0.04581738/h,
+  // block 5K $0.000139035/GiB-h, IPv4 $0.0053475/h capped at $3.9037.
+  // A: 1,000 × 1 h × $0.0216039 + 1,000 × 10 GiB × $0.000139035 + 1,000 × $0.0053475 = $28.34.
+  // B: 730 × $0.04581738 + 730 × 50 × $0.000139035 + $3.9037 = $42.43.
+  // C: 90 × $0.0216039 + 730 × 20 × $0.000139035 + $3.9037 = $7.88.
+  ["scaleway", "a", 28.34], ["scaleway", "b", 42.43], ["scaleway", "c", 7.88],
   // 1,000 one-hour minimums × (4,096 MB × $0.0000009 + 10 GB × $0.00002); 8 GiB / 50 GB × 730 h (infeasible: 2 vCPU max);
   // 90 h × $0.0040864 + 640 stopped h × 20 GB × $0.00002 (storage only).
   ["tierhive", "a", 3.89], ["tierhive", "b", 6.11], ["tierhive", "c", 0.62],

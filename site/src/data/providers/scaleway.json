@@ -4,8 +4,8 @@
   "url": "https://www.scaleway.com/en/virtual-instances/",
   "status": "researched",
   "kind": "vps",
-  "checkedOn": "2026-11-12",
-  "oneLiner": "French cloud provider: fixed-size virtual machines from €6.55 a month for a 2 vCPU DEV1-S before storage and IPv4, billed hourly with a 60-minute minimum, where powering off stops the compute meter but storage and the IPv4 keep billing.",
+  "checkedOn": "2026-12-28",
+  "oneLiner": "French cloud provider: fixed-size virtual machines from \u20ac6.55 a month for a 2 vCPU DEV1-S before storage and IPv4, billed hourly with a 60-minute minimum, where powering off stops the compute meter but storage and the IPv4 keep billing.",
   "whatItIs": [
     "Scaleway Instances are fixed-size virtual machines (vCPU, RAM and a bandwidth cap in one offer) sold by the hour from data centres in Paris, Amsterdam, Warsaw and Milan. Storage is not part of the offer: you attach a block volume or, on DEV1 and GP1, a local SSD, and pay for the provisioned size.",
     "It is an ordinary Linux server product rather than a sandbox service. You get root, SSH, your own kernel, Docker if you install it, a flexible public IPv4 and a security group. There is no prompt endpoint, no memory snapshot, no idle sleep and no session limit.",
@@ -17,101 +17,102 @@
   "sizes": "Fixed offers only, no custom CPU/RAM split. Shared and development ranges run from 1 vCPU / 1 GiB (STARDUST1-S) to 48 vCPU / 256 GiB (GP1-XL), with 100 Mbps to 10 Gbps of public bandwidth. Disk is separate: block volumes from 5 GB to 15 TB, up to 16 per Instance, or local SSD up to 600 GB on GP1. The boot volume must be at least 10 GB. Resizing means changing offer with a reboot of up to five minutes.",
   "billing": {
     "model": "Pay-as-you-go per resource: the Instance by the hour, the volume by provisioned GB-hour, and the flexible IPv4 by the hour. No plan fee, no commitment, no monthly cap. Prices are published in EUR before tax and invoiced monthly.",
-    "meter": "Hourly, with a minimum of 60 minutes per resource per start and stop event. DEV1-M is €0.0202/hour (about $0.0225), so an always-on month is 730 hours; the pricing page's 'approx. per month' is exactly the hourly rate × 730, not a cap.",
+    "meter": "Hourly, with a minimum of 60 minutes per resource per start and stop event. DEV1-M is \u20ac0.0202/hour (about $0.0216 at 1 EUR = $1.0695), so an always-on month is 730 hours; the pricing page's 'approx. per month' is exactly the hourly rate \u00d7 730, not a cap.",
     "stopped": "Powering off releases the hypervisor and stops compute billing. Attached storage (local kept or archived, or block volumes) and any reserved flexible IPv4 keep billing. Standby mode is different: the Instance stays allocated and is billed in full.",
     "planFee": "None. There is no subscription and no minimum commitment; Savings Plans are an optional discount for an hourly spend commitment, not a fee.",
-    "minimum": "A credit or debit card is required at signup. New Business customers with a valid payment method and no prior invoice get a €100 voucher, redeemable once. No Instance size is free, and default per-type quotas are small (DEV1-M 8 with a validated payment method, 15 with identity validated)."
+    "minimum": "A credit or debit card is required at signup. New Business customers with a valid payment method and no prior invoice get a \u20ac100 voucher, redeemable once. No Instance size is free, and default per-type quotas are small (DEV1-M 8 with a validated payment method, 15 with identity validated)."
   },
   "cost": {
     "A": {
-      "headline": "$29.49 a month",
+      "headline": "$28.34 a month",
       "shape": "DEV1-M (3 vCPU / 4 GiB), 10 GiB block volume, created and deleted for each task",
       "lines": [
         {
           "label": "Compute",
-          "arithmetic": "1,000 runs × 1 h minimum (10 min rounds up to the 60-minute floor) × $0.022483",
-          "amount": "$22.48"
+          "arithmetic": "1,000 runs \u00d7 1 h minimum (10 min rounds up to the 60-minute floor) \u00d7 $0.021604",
+          "amount": "$21.60"
         },
         {
           "label": "Block Storage 5K",
-          "arithmetic": "1,000 h × 10 GiB × $0.00014469",
-          "amount": "$1.45"
+          "arithmetic": "1,000 h \u00d7 10 GiB \u00d7 $0.00013903",
+          "amount": "$1.39"
         },
         {
           "label": "Flexible IPv4",
-          "arithmetic": "1,000 × 1 h × $0.005565",
-          "amount": "$5.57"
+          "arithmetic": "1,000 \u00d7 1 h \u00d7 $0.0053475",
+          "amount": "$5.35"
         }
       ],
-      "total": "$29.49",
+      "total": "$28.34",
       "notes": [
         "The size fits: DEV1-M is 3 vCPU / 4 GiB; the 10 GiB volume is the minimum boot size.",
-        "The 60-minute minimum is the whole cost: 1,000 ten-minute tasks are billed as 1,000 hours, not 166.7. On a per-second sandbox the same compute is about $3.75.",
-        "On DEV1 local SSD instead of block storage the disk line falls from $1.45 to $0.55 and the total to $28.59; the card prices block storage on every shape (see the caveats).",
-        "IPv6-only would save the $5.57 of IPv4, but many agent endpoints still need IPv4.",
+        "The 60-minute minimum is the whole cost: 1,000 ten-minute tasks are billed as 1,000 hours, not 166.7. On a per-second sandbox the same compute is about $3.60.",
+        "On DEV1 local SSD instead of block storage the disk line falls from $1.39 to $0.52 and the total to $27.48; the card prices block storage on every shape (see the caveats).",
+        "IPv6-only would save the $5.35 of IPv4, but many agent endpoints still need IPv4.",
         "Default quota is 8 DEV1-M Instances with a validated payment method (15 with identity validated), so the 1,000 tasks must run in sequence or be spread across offer types.",
-        "The engine prints $22.72: it applies the 60-minute floor to compute but not to storage, and the card excludes the IPv4.",
-        "Line amounts are rounded to the cent and add to $29.50; the precise total is $29.495."
+        "USD figures use the ECB rate for 24 December 2026, 1 EUR = 1.0695 USD. Euro list prices did not move.",
+        "Line amounts are rounded to the cent and add to $28.34; the precise total is $28.342."
       ],
       "flag": "This is the workload Scaleway is worst at: a per-second sandbox bills the ten minutes used, while the 60-minute minimum makes every task cost a full hour of compute, disk and IP."
     },
     "B": {
-      "headline": "$44.15 a month",
+      "headline": "$42.43 a month",
       "shape": "DEV1-L (4 vCPU / 8 GiB), 50 GiB block volume, 730 hours",
       "lines": [
         {
           "label": "Compute",
-          "arithmetic": "730 h × $0.047681",
-          "amount": "$34.81"
+          "arithmetic": "730 h \u00d7 $0.045817",
+          "amount": "$33.45"
         },
         {
           "label": "Block Storage 5K",
-          "arithmetic": "730 h × 50 GiB × $0.00014469",
-          "amount": "$5.28"
+          "arithmetic": "730 h \u00d7 50 GiB \u00d7 $0.00013903",
+          "amount": "$5.07"
         },
         {
           "label": "Flexible IPv4",
-          "arithmetic": "730 h × $0.005565",
-          "amount": "$4.06"
+          "arithmetic": "730 h \u00d7 $0.0053475, capped at \u20ac3.65 \u00d7 1.0695",
+          "amount": "$3.90"
         }
       ],
-      "total": "$44.15",
+      "total": "$42.43",
       "notes": [
         "DEV1-L is the cheapest offer that fits 4 vCPU / 8 GiB.",
-        "DEV1-L can use local SSD at €0.000049/GB/hour instead of block storage: the disk line falls from $5.28 to $1.99 and the total to $40.86. The card prices block storage on every shape (see the caveats).",
-        "It is old hardware: AMD EPYC 7281 at 2.1 GHz, shared vCPUs, and DEV1 has no SLA at all. The current-generation BASIC3-X4C-8G with 50 GiB of block storage is $73.53 a month, nearly twice as much, with a 99% SLO.",
+        "DEV1-L can use local SSD at \u20ac0.000049/GB/hour instead of block storage: the disk line falls from $5.07 to $1.91 and the total to $39.26. The card prices block storage on every shape (see the caveats).",
+        "It is old hardware: AMD EPYC 7281 at 2.1 GHz, shared vCPUs, and DEV1 has no SLA at all. The current-generation BASIC3-X4C-8G with 50 GiB of block storage is $70.66 a month, nearly twice as much, with a 99% SLO.",
         "There is no monthly cap, so the 730-hour figure is the bill, not a discount.",
-        "IPv6-only would be $40.09; snapshots or backups would add storage at €0.000049/GB/hour."
+        "IPv6-only would be $38.52; snapshots or backups would add storage at \u20ac0.000049/GB/hour.",
+        "USD figures use the ECB rate for 24 December 2026, 1 EUR = 1.0695 USD. Euro list prices did not move."
       ]
     },
     "C": {
-      "headline": "$8.20 a month",
+      "headline": "$7.88 a month",
       "shape": "DEV1-M (3 vCPU / 4 GiB), 20 GiB block volume, 90 running and 640 powered-off hours",
       "lines": [
         {
           "label": "Compute",
-          "arithmetic": "90 h × $0.022483",
-          "amount": "$2.02"
+          "arithmetic": "90 h \u00d7 $0.021604",
+          "amount": "$1.94"
         },
         {
           "label": "Block Storage 5K",
-          "arithmetic": "730 h × 20 GiB × $0.00014469",
-          "amount": "$2.11"
+          "arithmetic": "730 h \u00d7 20 GiB \u00d7 $0.00013903",
+          "amount": "$2.03"
         },
         {
           "label": "Flexible IPv4",
-          "arithmetic": "730 h × $0.005565 (reserved while the Instance is off)",
-          "amount": "$4.06"
+          "arithmetic": "730 h \u00d7 $0.0053475 (reserved while the Instance is off), capped at \u20ac3.65 \u00d7 1.0695",
+          "amount": "$3.90"
         }
       ],
-      "total": "$8.20",
+      "total": "$7.88",
       "notes": [
         "This is where Scaleway beats most VPS providers: the 640 powered-off hours cost no compute, only storage and the reserved IP.",
-        "On DEV1 local SSD the disk line falls from $2.11 to $0.80 and the total to $6.88; the card prices block storage on every shape (see the caveats).",
-        "Archiving local storage on stop does not save money: the archive is snapshot storage at the same €0.000049/GB/hour.",
-        "Deleting the Instance and rebuilding from an image would drop the storage and IP bills but also the address and the boot time; the IPv4 is the largest line here, so an IPv6-only machine is $4.14.",
-        "The engine prints $4.14: it models compute and block storage correctly and excludes the IPv4, which bills for 730 hours rather than the 90 running ones.",
-        "Line amounts are rounded to the cent and add to $8.19; the precise total is $8.198."
+        "On DEV1 local SSD the disk line falls from $2.03 to $0.77 and the total to $6.61; the card prices block storage on every shape (see the caveats).",
+        "Archiving local storage on stop does not save money: the archive is snapshot storage at the same \u20ac0.000049/GB/hour.",
+        "Deleting the Instance and rebuilding from an image would drop the storage and IP bills but also the address and the boot time; the IPv4 is the largest line here, so an IPv6-only machine is $3.97.",
+        "USD figures use the ECB rate for 24 December 2026, 1 EUR = 1.0695 USD. Euro list prices did not move.",
+        "Line amounts are rounded to the cent and add to $7.87; the precise total is $7.878."
       ],
       "flag": "The saving depends on powering the machine off. Standby mode keeps it allocated and bills it in full."
     }
@@ -120,7 +121,7 @@
     "facts": [
       {
         "label": "Legal entity",
-        "value": "Scaleway SAS, 8 rue de la Ville-l'Évêque, 75008 Paris, France; SIREN 433 115 904 RCS Paris; VAT FR 35 433115904; share capital €142,050.",
+        "value": "Scaleway SAS, 8 rue de la Ville-l'\u00c9v\u00eaque, 75008 Paris, France; SIREN 433 115 904 RCS Paris; VAT FR 35 433115904; share capital \u20ac142,050.",
         "source": {
           "url": "https://www.scaleway.com/en/legal-notice/",
           "quote": "SIREN: 433 115 904 RCS Paris",
@@ -150,7 +151,7 @@
         "value": "ISO/IEC 27001:2022 and HDS (French health-data hosting); SecNumCloud qualification is under assessment. No SOC 2 report is listed.",
         "source": {
           "url": "https://www.scaleway.com/en/security-and-compliance/",
-          "quote": "Scaleway is committed to obtaining the most stringent certifications (ISO 27001, HDS, SecNumCloud – currently undergoing assessment)",
+          "quote": "Scaleway is committed to obtaining the most stringent certifications (ISO 27001, HDS, SecNumCloud \u2013 currently undergoing assessment)",
           "confidence": "docs-confirmed"
         }
       },
@@ -177,7 +178,7 @@
         "value": "You must ask for compensation within 30 days after the month the target was missed, or nothing is owed.",
         "source": {
           "url": "https://www.scaleway.com/en/virtual-instances/sla/",
-          "quote": "Client’s request for compensation must be issued no later than thirty (30) days following the month during which the applicable Resources did not comply with the SLO.",
+          "quote": "Client\u2019s request for compensation must be issued no later than thirty (30) days following the month during which the applicable Resources did not comply with the SLO.",
           "confidence": "docs-confirmed"
         }
       },
@@ -219,8 +220,8 @@
   },
   "usability": {
     "dashboard": "Yes: the console creates Instances, volumes, snapshots, images, flexible IPs, security groups, private networks and templates, with an estimated cost before you confirm, a consumption view and billing alerts.",
-    "withoutCode": "Partly. Creating the machine is clicking, and Docker or WordPress can be preselected as an InstantApp, but everything that makes it an agent host — the agent, the database, the certificate, the service unit — is a terminal.",
-    "signup": "A Scaleway account with a validated payment method; a credit or debit card is required, prepaid and virtual cards are refused, and identity validation raises the default quotas. Business accounts can claim a €100 voucher.",
+    "withoutCode": "Partly. Creating the machine is clicking, and Docker or WordPress can be preselected as an InstantApp, but everything that makes it an agent host \u2014 the agent, the database, the certificate, the service unit \u2014 is a terminal.",
+    "signup": "A Scaleway account with a validated payment method; a credit or debit card is required, prepaid and virtual cards are refused, and identity validation raises the default quotas. Business accounts can claim a \u20ac100 voucher.",
     "docs": "Extensive: docs.scaleway.com covers Instances, Block Storage, IAM, billing and troubleshooting, with OpenAPI specifications, an official CLI, Python/Go/JS SDKs and a Terraform provider. The billing pages contradict each other on the IPv4 price and the old per-second wording survives in third-party guides.",
     "tripsUp": [
       "Every resource is billed for a minimum of 60 minutes, so a ten-minute task pays a full hour of compute, storage and IP.",
@@ -228,7 +229,7 @@
       "Standby mode sounds like a pause but is billed in full.",
       "The Instance price excludes storage and the IPv4, which together can be a third of a small machine's bill.",
       "The cheap DEV1, GP1, PLAY2 and PRO2 ranges have no SLA.",
-      "The console's 'approx. per month' is hourly × 730, not a cap.",
+      "The console's 'approx. per month' is hourly \u00d7 730, not a cap.",
       "Arm (BASIC2-A) offers can be the cheapest fit for large sizes."
     ]
   },
@@ -255,7 +256,7 @@
     },
     {
       "issue": "One storage class is priced for every shape",
-      "detail": "The card prices Block Storage 5K at €0.000130/GB/hour on every shape, because it is the only option on BASIC3, PLAY2, PRO2 and BASIC2-A and a valid option on DEV1, GP1 and STARDUST1. Local SSD on those three ranges costs €0.000049/GB/hour, 2.65× less: on local storage B is 0.86 instead of 4.15 and C is .88 instead of .20. The engine has one disk rate per plan and one stopped rate for the whole card, so a two-class card would misprice stopped block volumes; pricing one class keeps every printed number valid.",
+      "detail": "The card prices Block Storage 5K at \u20ac0.000130/GB/hour on every shape, because it is the only option on BASIC3, PLAY2, PRO2 and BASIC2-A and a valid option on DEV1, GP1 and STARDUST1. Local SSD on those three ranges costs \u20ac0.000049/GB/hour, 2.65\u00d7 less: on local storage B is 0.86 instead of 4.15 and C is .88 instead of .20. The engine has one disk rate per plan and one stopped rate for the whole card, so a two-class card would misprice stopped block volumes; pricing one class keeps every printed number valid.",
       "status": "open"
     }
   ],

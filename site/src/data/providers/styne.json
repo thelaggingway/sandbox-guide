@@ -3,7 +3,7 @@
   "name": "Styne",
   "url": "https://styne.ai",
   "status": "researched",
-  "checkedOn": "2026-11-26",
+  "checkedOn": "2026-12-28",
   "oneLiner": "Cheap, E2B-compatible microVMs that pause for free, plus cloud browsers that stay logged in, from a company launched in mid-November 2026.",
   "whatItIs": [
     "Styne runs Linux microVMs for code an AI agent writes or runs: create one from a template, run commands, move files, pause it with its memory kept, fork it and snapshot it. Each sandbox has its own kernel, disk and network.",
@@ -13,11 +13,11 @@
   ],
   "whoFor": "Developers who already use E2B-style sandboxes from code and want a lower price, and builders of browser agents that work on logged-in sites and sit idle between bursts. Not for someone who wants a dashboard to click a machine into existence, or who needs an EU region or a vendor with a track record.",
   "isolation": "A microVM per sandbox with its own kernel, disk and network; the hypervisor is not named. Root by default. Custom images come only from public docker.io, ghcr.io or quay.io images. Docker is documented only inside its CI runners, and nothing is published about nested virtualisation or GPUs.",
-  "sizes": "Four fixed sizes: small 2 vCPU / 4 GiB / 51 GiB, default 4 / 8 / 51, large 8 / 16 / 111 and xlarge 16 / 32 / 251 (Scale plan only). CPU is shared with a 16% per-vCPU baseline plus burst credit; paid accounts can ask for whole cores. One open region, US East (Ashburn); Amsterdam is \"coming back later\".",
+  "sizes": "Five fixed sizes: xsmall 1 vCPU / 2 GiB / 51 GiB, small 2 / 4 / 51, default 4 / 8 / 51, large 8 / 16 / 111 and xlarge 16 / 32 / 251 (Scale plan only). CPU is shared with a 16% per-vCPU baseline plus burst credit; paid accounts can ask for whole cores. One open region, US East (Ashburn); Amsterdam is \"coming back later\".",
   "billing": {
     "model": "A monthly plan with included VM hours, then a flat hourly price per size: Starter $20 (700 hours), Pro $99 (4,000) and Scale $499 (14,000). Included hours are counted at the 4 vCPU / 8 GB size.",
-    "meter": "Per second while running: $0.016 an hour for small, $0.032 default, $0.064 large and $0.128 xlarge, after the included hours (rates since 20 November 2026). Disk is not charged separately; snapshots and volumes are $0 today.",
-    "stopped": "A paused sandbox costs $0 and is kept, memory included, until you delete it. The billing page also says a paused sandbox is metered at its pause tier's rate, but publishes no such rate.",
+    "meter": "Per second while running: $0.008 an hour for xsmall, $0.016 small, $0.032 default, $0.064 large and $0.128 xlarge, after the included hours. Disk is not charged separately; snapshots and volumes are $0 today.",
+    "stopped": "A paused sandbox costs $0 and is kept, memory included, until you delete it. Paused time shows as paused_seconds in usage.",
     "planFee": "Starter $20, Pro $99, Scale $499 a month. Starter starts with a 7-day trial that needs a card; Pro and Scale are charged at checkout.",
     "minimum": "No minimum duration, but no plan-free use: an account with no trial or plan cannot start a sandbox, and an agent-created account gets 300 free sandbox seconds once."
   },

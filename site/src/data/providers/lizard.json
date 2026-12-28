@@ -3,21 +3,21 @@
   "name": "Lizard",
   "url": "https://lizard.build",
   "status": "researched",
-  "checkedOn": "2026-11-12",
+  "checkedOn": "2026-12-28",
   "oneLiner": "Firecracker sandboxes at a flat hourly price per size, plus an app platform for whatever the agent builds.",
   "whatItIs": [
-    "Lizard is a cloud platform with two halves. Sandboxes are Firecracker microVMs for running agent code, sold in three fixed sizes at a flat hourly price. An app platform deploys a repository, with managed Postgres, Redis and S3-compatible storage.",
+    "Lizard is a cloud platform with two halves. Sandboxes are Firecracker microVMs for running agent code, sold in listed sizes at a flat hourly price. An app platform deploys a repository, with managed Postgres, Redis and S3-compatible storage.",
     "The docs describe the sandbox half first and treat app deployment as the second step, once the agent has built something. The two halves are billed on different meters, which is the most confusing thing about the product.",
-    "The self-serve plans are Pro at $19 a month, Pro 5x at $99 and Pro 20x at $499; each includes its own fee back as usage across the whole platform, and the bigger two raise the sandbox limits."
+    "The self-serve plans are Pro at $19 a month, Pro 5x at $99, Pro 10x at $199 and Pro 25x at $499; each includes its own fee back as usage across the whole platform, and the bigger three raise the sandbox limits."
   ],
   "whoFor": "Agent builders who want cheap per-hour machines with generous pause and snapshot semantics, and who may want to deploy the result on the same platform.",
   "isolation": "Firecracker microVM with its own guest kernel, commands run as root by default, Linux only. Docker inside a sandbox, systemd and nested virtualisation are not documented.",
-  "sizes": "Four fixed sizes: Mini 1 vCPU / 2 GB / 5 GB, Small 2 vCPU / 4 GB / 20 GB, Medium 4 vCPU / 8 GB / 40 GB, Large 8 vCPU / 16 GB / 80 GB. Mini starts only from four templates and takes no volume. No custom size and no live resize. Volumes add 1 to 50 GB at `/workspace`.",
+  "sizes": "Six listed sizes: Nano 0.5 vCPU / 1 GB / 5 GB, Mini 1 vCPU / 2 GB / 10 GB, Small 2 vCPU / 4 GB / 20 GB, Medium 4 vCPU / 8 GB / 40 GB, Large 8 vCPU / 16 GB / 80 GB and Big 16 vCPU / 32 GB / 120 GB. Mini starts only from four templates and takes no volume. No custom size and no live resize. Volumes add extra disk at `/workspace`.",
   "billing": {
-    "model": "Three plans, Pro at $19, Pro 5x at $99 and Pro 20x at $499 a month, each including its fee as usage; sandboxes are a flat hourly price per size.",
+    "model": "Four plans, Pro at $19, Pro 5x at $99, Pro 10x at $199 and Pro 25x at $499 a month, each including its fee as usage; sandboxes are a flat hourly price per size.",
     "meter": "Per second while running, idle time included, at $0.0081 / $0.0162 / $0.0324 / $0.0648 an hour for Mini / Small / Medium / Large. Volumes bill per GB-month on used space.",
-    "stopped": "Paused compute is $0, and no storage charge for a paused sandbox's disk or memory is published. A stopped sandbox is deleted, so only volumes and snapshots remain.",
-    "planFee": "$19 (Pro), $99 (Pro 5x) or $499 (Pro 20x) a month, each coming back as the same amount of usage. Unused usage does not carry over.",
+    "stopped": "Paused compute is $0. A paused sandbox and each snapshot bill used disk at $0.14 per GB-month, the same as a volume. A stopped sandbox is deleted, so only volumes and snapshots remain.",
+    "planFee": "$19 (Pro), $99 (Pro 5x), $199 (Pro 10x) or $499 (Pro 25x) a month, each coming back as the same amount of usage. Unused usage does not carry over.",
     "minimum": "$19 a month is the floor. The 7-day trial includes $5 of usage, needs a card, and runs 1 Small and 2 Mini at a time for at most an hour each."
   },
   "cost": {
@@ -39,7 +39,7 @@
       "total": "$19.00",
       "notes": [
         "The size exists exactly, so no substitution is needed.",
-        "Pro has no limit on sandbox starts, so 1,000 tasks can run in a day within 40 vCPU at once."
+        "Pro has no limit on sandbox starts, so 1,000 tasks can run in a day within 60 vCPU at once."
       ]
     },
     "B": {
@@ -84,7 +84,7 @@
         "Small now has 20 GB of disk, so no volume is needed.",
         "Stopped here means killed, which deletes the sandbox disk: pause instead, or keep files on a volume."
       ],
-      "flag": "Pausing instead of stopping keeps the whole disk and memory, at no published storage charge."
+      "flag": "Pausing instead of stopping keeps the whole disk and memory, and bills used disk at $0.14 per GB-month."
     }
   },
   "company": {
@@ -195,8 +195,8 @@
       "status": "open"
     },
     {
-      "issue": "No spending cap",
-      "detail": "Overage is charged automatically in steps from $20 up to $1,000, with no ceiling. The docs say so explicitly.",
+      "issue": "Spending cap is optional",
+      "detail": "Overage is charged automatically in steps from $20 up to $1,000 unless the account owner sets a spending cap on the Billing page. Hitting the cap pauses apps, databases and sandboxes.",
       "status": "open"
     },
     {
