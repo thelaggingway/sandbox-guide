@@ -46,11 +46,12 @@
       "total": "$28.34",
       "notes": [
         "The size fits: DEV1-M is 3 vCPU / 4 GiB; the 10 GiB volume is the minimum boot size.",
-        "The 60-minute minimum is the whole cost: 1,000 ten-minute tasks are billed as 1,000 hours, not 166.7.",
+        "The 60-minute minimum is the whole cost: 1,000 ten-minute tasks are billed as 1,000 hours, not 166.7. On a per-second sandbox the same compute is about $3.60.",
+        "On DEV1 local SSD instead of block storage the disk line falls from $1.39 to $0.52 and the total to $27.48; the card prices block storage on every shape (see the caveats).",
         "IPv6-only would save the $5.35 of IPv4, but many agent endpoints still need IPv4.",
         "Default quota is 8 DEV1-M Instances with a validated payment method (15 with identity validated), so the 1,000 tasks must run in sequence or be spread across offer types.",
         "USD figures use the ECB rate for 24 December 2026, 1 EUR = 1.0695 USD. Euro list prices did not move.",
-        "Line amounts are rounded to the cent and add to $28.34."
+        "Line amounts are rounded to the cent and add to $28.34; the precise total is $28.342."
       ],
       "flag": "This is the workload Scaleway is worst at: a per-second sandbox bills the ten minutes used, while the 60-minute minimum makes every task cost a full hour of compute, disk and IP."
     },
@@ -70,14 +71,17 @@
         },
         {
           "label": "Flexible IPv4",
-          "arithmetic": "capped at \u20ac3.65 \u00d7 1.0695",
+          "arithmetic": "730 h \u00d7 $0.0053475, capped at \u20ac3.65 \u00d7 1.0695",
           "amount": "$3.90"
         }
       ],
       "total": "$42.43",
       "notes": [
         "DEV1-L is the cheapest offer that fits 4 vCPU / 8 GiB.",
+        "DEV1-L can use local SSD at \u20ac0.000049/GB/hour instead of block storage: the disk line falls from $5.07 to $1.91 and the total to $39.26. The card prices block storage on every shape (see the caveats).",
+        "It is old hardware: AMD EPYC 7281 at 2.1 GHz, shared vCPUs, and DEV1 has no SLA at all. The current-generation BASIC3-X4C-8G with 50 GiB of block storage is $70.66 a month, nearly twice as much, with a 99% SLO.",
         "There is no monthly cap, so the 730-hour figure is the bill, not a discount.",
+        "IPv6-only would be $38.52; snapshots or backups would add storage at \u20ac0.000049/GB/hour.",
         "USD figures use the ECB rate for 24 December 2026, 1 EUR = 1.0695 USD. Euro list prices did not move."
       ]
     },
@@ -97,13 +101,16 @@
         },
         {
           "label": "Flexible IPv4",
-          "arithmetic": "730 h reserved, capped at \u20ac3.65 \u00d7 1.0695",
+          "arithmetic": "730 h \u00d7 $0.0053475 (reserved while the Instance is off), capped at \u20ac3.65 \u00d7 1.0695",
           "amount": "$3.90"
         }
       ],
       "total": "$7.88",
       "notes": [
         "This is where Scaleway beats most VPS providers: the 640 powered-off hours cost no compute, only storage and the reserved IP.",
+        "On DEV1 local SSD the disk line falls from $2.03 to $0.77 and the total to $6.61; the card prices block storage on every shape (see the caveats).",
+        "Archiving local storage on stop does not save money: the archive is snapshot storage at the same \u20ac0.000049/GB/hour.",
+        "Deleting the Instance and rebuilding from an image would drop the storage and IP bills but also the address and the boot time; the IPv4 is the largest line here, so an IPv6-only machine is $3.97.",
         "USD figures use the ECB rate for 24 December 2026, 1 EUR = 1.0695 USD. Euro list prices did not move.",
         "Line amounts are rounded to the cent and add to $7.87; the precise total is $7.878."
       ],
